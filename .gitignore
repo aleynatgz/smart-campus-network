@@ -1,0 +1,7 @@
+*.key
+*.pem
+.env
+results/raw/
+evidence/*.pcap
+*.vdi
+*.iso
